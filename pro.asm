@@ -1,19 +1,4 @@
-; ==========================================================================
-;  Dr. Driving Lite - Phase 1: Screen Setup
-;  COAL Final Project, FAST-NU Lahore
-;
-;  Assemble :  nasm phase1.asm -o phase1.com -l phase1.lst
-;  Run      :  phase1.com  (DOSBox)        -> press any key to exit
-;
-;  Video    :  VGA mode 13h = 320 x 200, 256 colours, video memory at A000h
-;              pixel (x,y) lives at offset  y*320 + x
-;  Only 8086 instructions are used (no pusha, no shifts by immediate).
-;
-;  Screen elements (numbers match Figure 1 of the project document)
-;    1 Time bar          2 Distance and score    3 Road and lane lines
-;    4 Traffic           5 Bonnet                6 Speed box
-;    7 Fuel bar          8 Steering wheel
-; ==========================================================================
+
 
 [org 0x100]
 
