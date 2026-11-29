@@ -4,14 +4,6 @@
 A small first-person driving game in 16-bit x86 assembly (NASM, DOS .COM program) for the
 COAL final project, FAST NUCES Lahore. The player drives on a three-lane highway, avoids
 traffic, and then parks the car in a marked bay.
-
-## Team
-
-| Partner | Roll no. | GitHub | Worked on |
-|---|---|---|---|
-| Partner 1 | _fill in_ | _fill in_ | _fill in (for example Phase 1 screen, road, cars)_ |
-| Partner 2 | _fill in_ | _fill in_ | _fill in (for example Phase 2 logic, Phase 3 parking, README)_ |
-
 ## Files
 
 | File | What it is |
